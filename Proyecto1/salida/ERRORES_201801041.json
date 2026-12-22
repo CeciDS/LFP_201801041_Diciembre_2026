@@ -1,0 +1,60 @@
+{
+  "errores": [
+    {
+      "numero": 1,
+      "categoria": "Ejecución",
+      "lexema": "DIVISION",
+      "descripcion": "División entre cero",
+      "fila": 3,
+      "columna": 5
+    },
+    {
+      "numero": 2,
+      "categoria": "Ejecución",
+      "lexema": "RAIZ",
+      "descripcion": "Raíz de índice par de un número negativo",
+      "fila": 8,
+      "columna": 5
+    },
+    {
+      "numero": 3,
+      "categoria": "Ejecución",
+      "lexema": "INVERSO",
+      "descripcion": "Inverso de cero",
+      "fila": 13,
+      "columna": 5
+    },
+    {
+      "numero": 4,
+      "categoria": "Ejecución",
+      "lexema": "TANGENTE",
+      "descripcion": "Tangente indefinida (90 + 180k grados)",
+      "fila": 17,
+      "columna": 5
+    },
+    {
+      "numero": 5,
+      "categoria": "Ejecución",
+      "lexema": "MOD",
+      "descripcion": "Módulo entre cero",
+      "fila": 21,
+      "columna": 5
+    },
+    {
+      "numero": 6,
+      "categoria": "Léxico",
+      "lexema": "@",
+      "descripcion": "Carácter no reconocido",
+      "fila": 28,
+      "columna": 18
+    },
+    {
+      "numero": 7,
+      "categoria": "Estructura",
+      "lexema": "\"Valor2\"",
+      "descripcion": "Falta ';' antes de \"Valor2\"",
+      "fila": 34,
+      "columna": 7
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+digraph Arbol {
+  label="Operaciones anidadas de nivel avanzado"; labelloc="t"; fontsize=18;
+  node [shape=diamond, style=filled, fillcolor="green", fontcolor="white"];
+  n1 [label="SUMA\n9.75"];
+  n2 [label="RESTA\n9.5"];
+  n3 [label="POTENCIA\n8"];
+  n4 [label="2"];
+  n3 -> n4 [label="Valor1"];
+  n5 [label="3"];
+  n3 -> n5 [label="Valor2"];
+  n2 -> n3 [label="Valor1"];
+  n6 [label="-1.5"];
+  n2 -> n6 [label="Valor2"];
+  n1 -> n2 [label="Valor1"];
+  n7 [label="INVERSO\n0.25"];
+  n8 [label="4"];
+  n7 -> n8 [label="Valor1"];
+  n1 -> n7 [label="Valor2"];
+}

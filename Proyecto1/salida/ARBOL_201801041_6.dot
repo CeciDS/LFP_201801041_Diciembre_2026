@@ -1,0 +1,9 @@
+digraph Arbol {
+  label="Prueba de errores"; labelloc="t"; fontsize=18;
+  node [shape=circle, style=filled, fillcolor="gray", fontcolor="black"];
+  n1 [label="SUMA\n10"];
+  n2 [label="7"];
+  n1 -> n2 [label="Valor1"];
+  n3 [label="3"];
+  n1 -> n3 [label="Valor2"];
+}

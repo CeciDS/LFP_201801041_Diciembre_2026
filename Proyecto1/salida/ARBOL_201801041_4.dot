@@ -1,0 +1,7 @@
+digraph Arbol {
+  label="Operaciones anidadas de nivel avanzado"; labelloc="t"; fontsize=18;
+  node [shape=diamond, style=filled, fillcolor="green", fontcolor="white"];
+  n1 [label="TANGENTE\n1"];
+  n2 [label="45"];
+  n1 -> n2 [label="Valor1"];
+}

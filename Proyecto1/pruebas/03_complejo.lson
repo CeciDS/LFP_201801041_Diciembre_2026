@@ -1,0 +1,50 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "SUMA";
+      "Valor1": {
+        "Operacion": "RESTA";
+        "Valor1": {
+          "Operacion": "POTENCIA";
+          "Valor1": 2;
+          "Valor2": 3
+        };
+        "Valor2": -1.5
+      };
+      "Valor2": {
+        "Operacion": "INVERSO";
+        "Valor1": 4
+      }
+    };
+    {
+      "Operacion": "MULTIPLICACION";
+      "Valor1": {
+        "Operacion": "SENO";
+        "Valor1": 30
+      };
+      "Valor2": -2
+    };
+    {
+      "Operacion": "DIVISION";
+      "Valor1": 99;
+      "Valor2": {
+        "Operacion": "RAIZ";
+        "Valor1": 81;
+        "Valor2": 2
+      }
+    };
+    {
+      "Operacion": "TANGENTE";
+      "Valor1": 45
+    };
+    {
+      "Operacion": "MOD";
+      "Valor1": 17;
+      "Valor2": 5
+    }
+  ];
+  "Texto": "Operaciones anidadas de nivel avanzado";
+  "Color-Fondo-Nodo": "Verde";
+  "Color-Fuente-Nodo": "Blanco";
+  "Forma-Nodo": "Rombo"
+}

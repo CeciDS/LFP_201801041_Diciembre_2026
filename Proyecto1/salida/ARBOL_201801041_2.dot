@@ -1,0 +1,11 @@
+digraph Arbol {
+  label="Operaciones anidadas de nivel avanzado"; labelloc="t"; fontsize=18;
+  node [shape=diamond, style=filled, fillcolor="green", fontcolor="white"];
+  n1 [label="MULTIPLICACION\n-1"];
+  n2 [label="SENO\n0.5"];
+  n3 [label="30"];
+  n2 -> n3 [label="Valor1"];
+  n1 -> n2 [label="Valor1"];
+  n4 [label="-2"];
+  n1 -> n4 [label="Valor2"];
+}

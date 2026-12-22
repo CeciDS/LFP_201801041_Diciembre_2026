@@ -1,0 +1,28 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "SUMA";
+      "Valor1": 12.5;
+      "Valor2": 7.5
+    };
+    {
+      "Operacion": "RESTA";
+      "Valor1": 20;
+      "Valor2": 6.5
+    };
+    {
+      "Operacion": "MULTIPLICACION";
+      "Valor1": 4;
+      "Valor2": -3
+    };
+    {
+      "Operacion": "DIVISION";
+      "Valor1": 27;
+      "Valor2": 3
+    }
+  ];
+  "Texto": "Operaciones basicas";
+  "Color-Fondo-Nodo": "Amarillo";
+  "Color-Fuente-Nodo": "Negro";
+  "Forma-Nodo": "Circulo"
+}

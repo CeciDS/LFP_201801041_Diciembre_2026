@@ -1,0 +1,47 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "SUMA";
+      "Valor1": {
+        "Operacion": "RESTA";
+        "Valor1": 10.5;
+        "Valor2": -2.5
+      };
+      "Valor2": 0.25
+    };
+    {
+      "Operacion": "MULTIPLICACION";
+      "Valor1": -3;
+      "Valor2": {
+        "Operacion": "SUMA";
+        "Valor1": 2.5;
+        "Valor2": 1.5
+      }
+    };
+    {
+      "Operacion": "RESTA";
+      "Valor1": {
+        "Operacion": "POTENCIA";
+        "Valor1": 2;
+        "Valor2": 3
+      };
+      "Valor2": 2.5
+    };
+    {
+      "Operacion": "DIVISION";
+      "Valor1": {
+        "Operacion": "RAIZ";
+        "Valor1": 81;
+        "Valor2": 2
+      };
+      "Valor2": {
+        "Operacion": "COSENO";
+        "Valor1": 60
+      }
+    }
+  ];
+  "Texto": "Operaciones anidadas de nivel intermedio";
+  "Color-Fondo-Nodo": "Azul";
+  "Color-Fuente-Nodo": "Blanco";
+  "Forma-Nodo": "Rectangulo"
+}

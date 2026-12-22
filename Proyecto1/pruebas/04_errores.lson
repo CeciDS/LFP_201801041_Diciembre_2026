@@ -1,0 +1,41 @@
+{
+  "Operaciones": [
+    {
+      "Operacion": "DIVISION";
+      "Valor1": 12;
+      "Valor2": 0
+    };
+    {
+      "Operacion": "RAIZ";
+      "Valor1": -16;
+      "Valor2": 2
+    };
+    {
+      "Operacion": "INVERSO";
+      "Valor1": 0
+    };
+    {
+      "Operacion": "TANGENTE";
+      "Valor1": 90
+    };
+    {
+      "Operacion": "MOD";
+      "Valor1": 8;
+      "Valor2": 0
+    };
+    {
+      "Operacion": "SUMA";
+      "Valor1": 7@;
+      "Valor2": 3
+    };
+    {
+      "Operacion": "RESTA";
+      "Valor1": 8
+      "Valor2": 2
+    }
+  ];
+  "Texto": "Prueba de errores";
+  "Color-Fondo-Nodo": "Gris";
+  "Color-Fuente-Nodo": "Negro";
+  "Forma-Nodo": "Circulo"
+}
